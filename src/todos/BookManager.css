@@ -1,0 +1,43 @@
+
+.book-container{
+    color:blueviolet;
+    padding:14px;
+    border-radius: 20px;
+    margin: 30px;
+    border-color: pink;
+    background-color: goldenrod;
+    
+
+}
+.nice{
+    color: darkmagenta;
+    font-size: 100PX;
+    text-align: center;
+    text-shadow: none;
+    text-decoration: double;
+    font-family: 'Times New Roman', Times, serif;
+}
+.edit-btn{
+    color: aqua;
+    border-radius: 20px;
+    border-color: aliceblue;
+    background-color: orangered;
+
+    
+}
+.delete-btn{
+    color:royalblue;
+    background-color: azure;
+    border-radius: 20px;
+    border-color: white;
+
+}
+.dora{
+    color:crimson;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    font-display: auto;
+}
+.book-card{
+    background-color: springgreen;
+}
