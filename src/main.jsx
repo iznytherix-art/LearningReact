@@ -1,15 +1,10 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
-import BookManager from './todos/BookManager.jsx'
-import UserCard from './todos/card/UserCard.jsx'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
 
-createRoot(document.getElementById('root')).render(
-   <StrictMode>
-    <App/>
-   {/* <BookManager/> */}
-   <UserCard/>
+import App from "./App.jsx";
 
-  </StrictMode>,
-)
+createRoot(document.getElementById("root")).render(
+    <StrictMode>
+        <App />
+    </StrictMode>
+);
